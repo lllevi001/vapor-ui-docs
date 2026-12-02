@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as n,ag as h}from"./chunks/framework.D5Lu1YaK.js";const g=JSON.parse('{"title":"Vapor UI 组件文档","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),t={name:"index.md"};function k(p,s,l,e,d,E){return a(),n("div",null,[...s[0]||(s[0]=[h("",22)])])}const o=i(t,[["render",k]]);export{g as __pageData,o as default};
